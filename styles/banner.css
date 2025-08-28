@@ -1,0 +1,31 @@
+/* PROMO BANNER */
+.promo-banner {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: white;
+    padding: 2rem;
+    border-radius: var(--radius);
+    text-align: center;
+    margin: 3rem 0;
+    box-shadow: var(--shadow-lg);
+    margin: 20px;
+}
+
+.promo-banner h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.promo-banner p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.promo-banner .btn {
+    background: var(--card);
+    color: var(--text);
+}
+
+.promo-banner .btn:hover {
+    background: var(--bg);
+}
+

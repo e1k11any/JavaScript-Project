@@ -1,0 +1,62 @@
+/* RESPONSIVE DESIGN */
+@media (max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .product-details {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 0.95rem;
+    }
+
+    header .container {
+        flex-direction: column;
+        gap: 1.25rem;
+    }
+
+    #nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+
+    .filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-item {
+        flex-basis: auto;
+    }
+
+    .slide-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cart-item-info {
+        justify-content: center;
+    }
+
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+}
